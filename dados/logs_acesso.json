@@ -1,8 +1,19 @@
 {
-  "exportado_em": "2026-12-09T12:53:08.495409",
-  "total_logs": 347,
+  "exportado_em": "2026-12-09T15:33:44.989894",
+  "total_logs": 348,
   "nota": "Últimos 5000 acessos registrados.",
   "logs": [
+    {
+      "usuario": "jennifer",
+      "data_hora": "09/12/2026 12:33:43",
+      "data": "09/12/2026",
+      "hora": "12:33:43",
+      "dia_semana": "Wednesday",
+      "ip_local": "10.12.84.151",
+      "hostname": "localhost",
+      "sistema": "Linux 6.12.110+",
+      "origem": "web"
+    },
     {
       "usuario": "Karol",
       "data_hora": "09/12/2026 09:53:07",
