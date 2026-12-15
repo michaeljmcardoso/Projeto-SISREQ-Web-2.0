@@ -1,5 +1,5 @@
 {
-  "exportado_em": "2026-12-15T17:49:28.409596",
+  "exportado_em": "2026-12-15T19:16:43.622942",
   "total_processos": 446,
   "processos": [
     {
@@ -13370,8 +13370,8 @@
       "Titulo": "SEM TITULO",
       "PNRA": "NAO-INICIADO",
       "Relatorio_Antropologico": "Sem_Relatório",
-      "Latitude": "",
-      "Longitude": "",
+      "Latitude": null,
+      "Longitude": null,
       "Certidao_FCP": "Certificada",
       "Data_Certificacao": null,
       "Sobreposicao": "SEM INFORMAÇÃO",
